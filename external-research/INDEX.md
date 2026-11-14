@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one combined search found no VR mod for Prince of Persia (2008) by anyone else. Nothing new.
+**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no VR mod (an old 3D Vision fix only). Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one combined search found no VR mod for Prince of Persia (2008) by anyone else. Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-10-26 — CHECK-IN.** Inbox empty; board unchanged since 10-16 (next is a first-person framing from `PopFreeRoamingCamera`'s fields). One search for a public field list or camera mod for the Scimitar/Anvil family (Assassin's Creed 1) found none; only memory-editing tables for much later Assassin's Creed games. A negative from one search. Nothing new._
 
